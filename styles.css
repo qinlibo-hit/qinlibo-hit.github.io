@@ -746,6 +746,7 @@ p {
 }
 
 .mentorship-results .mentorship-chip {
+  display: inline;
   margin: 0;
   padding: 0;
   border-radius: 0;
@@ -753,8 +754,7 @@ p {
 }
 
 html:lang(zh) .mentorship-results {
-  text-align: justify;
-  text-justify: inter-ideograph;
+  text-align: left;
 }
 
 .text-link {
